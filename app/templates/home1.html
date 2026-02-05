@@ -1,0 +1,130 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Details</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6f8;
+        }
+
+        .container {
+            width: 400px;
+            margin: 80px auto;
+            padding: 20px;
+            background: #ffffff;
+            border-radius: 6px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+            box-sizing: border-box;
+        }
+
+        button {
+            width: 100%;
+            margin-top: 20px;
+            padding: 10px;
+            background: #111;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #333;
+        }
+
+        .msg {
+            margin-top: 15px;
+            text-align: center;
+            color: green;
+        }
+        table {
+            border-collapse: collapse;
+            width: 50%;
+}
+th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+#createbtn,
+#edbtn {
+    display: inline-block;
+    padding: 10px 22px;
+    background: #2563eb;
+    color: #fff;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    user-select: none;
+    text-align: center;
+    transition: all 0.25s ease;
+}
+
+#createbtn:hover,
+#edbtn:hover {
+    background: #1e40af;
+    transform: translateY(-1px);
+}
+
+#createbtn:active,
+#edbtn:active {
+    transform: scale(0.97);
+}
+</style>
+
+   
+</head>
+<body>
+
+<div class="container">
+    <h2>Student Details</h2>
+
+    <form id="studentForm">
+        <label>Name</label>
+        <input type="text" id="name">
+
+        <label>Age</label>
+        <input type="number" id="age">
+
+        <label>Department</label>
+        <input type="text" id="department">
+
+        <label>College</label>
+        <input type="text" id="college">
+
+        <p  id="createbtn">Add</p>
+        <p id="edbtn" style="display:none">Edit</p>
+    </form>
+</div>
+
+<table id="maintable">
+
+</table>
+
+
+
+    <script src="{% static 'bala.js' %}">
+
+    </script>
+</div>
